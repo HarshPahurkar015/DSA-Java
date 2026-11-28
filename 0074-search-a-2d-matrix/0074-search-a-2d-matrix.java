@@ -3,13 +3,13 @@ class Solution {
         int rows = matrix.length;
         int cols = matrix[0].length;
 
-        int l=0;
+        int l = 0;
         int r = rows*cols-1;
 
         while(l<=r){
             int mid = l + (r-l)/2;
-            int row = mid/cols;
-            int col = mid%cols;
+            int row = mid / cols;
+            int col = mid % cols;
 
             int value = matrix[row][col];
             if(value == target){
