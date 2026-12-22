@@ -13,8 +13,9 @@ class Solution {
         while(head != null && head.val == val){
             head = head.next;
         }
-        ListNode curr = head;
 
+        ListNode curr = head;
+        
         while(curr != null && curr.next != null){
             if(curr.next.val == val){
                 curr.next = curr.next.next;
@@ -22,6 +23,7 @@ class Solution {
                 curr = curr.next;
             }
         }
+
         return head;
     }
 }
