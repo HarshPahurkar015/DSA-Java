@@ -14,13 +14,12 @@ public class Solution {
         ListNode a = headA;
         ListNode b = headB;
 
-        while(a != b){
-            if(a == null){
+        while(a!=b){
+            if(a==null){
                 a = headB;
             }else{
                 a = a.next;
             }
-
 
             if(b == null){
                 b = headA;
@@ -28,7 +27,6 @@ public class Solution {
                 b = b.next;
             }
         }
-
         return a;
     }
 }
