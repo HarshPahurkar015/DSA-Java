@@ -11,8 +11,9 @@ class Solution {
 
             if(count == 3){
                 return nums[i];
-            }   
+            }
         }
+
         return nums[n-1];
     }
 }
