@@ -1,11 +1,16 @@
 class Solution {
     public boolean isPerfectSquare(int num) {
-        if(num == 1){
-            return true;
-        }
-        for(long i=0; i*i<=num; i++){
-            if(num == i*i){
+        long low = 1;
+        long high = num;
+        while(low<=high){
+            long mid = low + (high - low)/2;
+            long square = mid * mid;
+            if(square == num){
                 return true;
+            }else if(square < num){
+                low = mid + 1;
+            }else{
+                high = mid-1;
             }
         }
 
